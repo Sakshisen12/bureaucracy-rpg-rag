@@ -11,14 +11,14 @@ import httpx
 
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_community.retrievers import BM25Retriever
+from hybrid import HybridRetriever
 
 load_dotenv()
 
 # ---------------------------------------------------------------------------
-# Global BM25 retriever — pure Python, no embeddings, no PyTorch
+# Global hybrid retriever — BM25 + vector embeddings (FAISS), fused with RRF
 # ---------------------------------------------------------------------------
-retriever: BM25Retriever | None = None
+retriever: HybridRetriever | None = None
 
 # ---------------------------------------------------------------------------
 # Groq REST API — OpenAI-compatible endpoint
@@ -279,7 +279,7 @@ async def upload_pdf(file: UploadFile = File(...)):
         text_splitter = RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=50)
         chunks = text_splitter.split_documents(docs)
 
-        retriever = BM25Retriever.from_documents(chunks, k=3)
+        retriever = HybridRetriever(chunks, k=3)
         return {"status": "success", "message": f"Processed {len(chunks)} chunks from {len(docs)} pages"}
 
     except HTTPException:
@@ -307,7 +307,7 @@ async def evaluate_action(req: ActionRequest, request: Request):
             detail="GROQ_API_KEY missing — add it in Render Environment settings."
         )
 
-    docs = retriever.invoke(req.action)
+    docs = retriever.retrieve(req.action)
     context = "\n\n".join([doc.page_content for doc in docs])
 
     # Build conversation history for context (last 5 turns max to stay within token limits)

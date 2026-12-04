@@ -9,3 +9,5 @@ langchain-core
 httpx
 pypdf
 rank_bm25
+fastembed
+faiss-cpu
