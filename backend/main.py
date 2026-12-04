@@ -16,7 +16,8 @@ from hybrid import HybridRetriever
 load_dotenv()
 
 # ---------------------------------------------------------------------------
-# Global hybrid retriever — BM25 + vector embeddings (FAISS), fused with RRF
+# Global retriever — BM25 / dense (BGE + FAISS) / weighted hybrid (RRF)
+# On small servers set RETRIEVAL_MODE=bm25 to skip embeddings (512 MB limit)
 # ---------------------------------------------------------------------------
 retriever: HybridRetriever | None = None
 
