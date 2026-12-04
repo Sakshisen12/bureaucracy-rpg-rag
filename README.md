@@ -157,7 +157,7 @@ The **deployed demo runs `RETRIEVAL_MODE=bm25`**, because Render's free tier has
 
 The repo includes a reproducible harness that compares the three retrievers and checks answer faithfulness.
 
-**Setup:** the [Sightsavers UK Expenses Policy (2017)](https://www.sightsavers.org/) — 26 pages, split into 123 chunks of ~500 characters — and **40 hand-written queries**. Each query has a `gold_snippet`, a short passage that the correct clause must contain. 20 queries use the policy's own wording (literal) and 20 use everyday wording (paraphrased), e.g. *"Can I expense my coffee and snacks on the train to London?"*
+**Setup:** the [Sightsavers UK Expenses Policy (2017)]([https://www.sightsavers.org/](https://www.sightsavers.org/wp-content/uploads/2017/08/Sightsavers-UK-expense-policy-2017.pdf)) — 26 pages, split into 123 chunks of ~500 characters — and **40 hand-written queries**. Each query has a `gold_snippet`, a short passage that the correct clause must contain. 20 queries use the policy's own wording (literal) and 20 use everyday wording (paraphrased), e.g. *"Can I expense my coffee and snacks on the train to London?"*
 
 **Metrics**
 - **hit@3** — fraction of queries where the correct clause appears in the top 3 retrieved chunks
