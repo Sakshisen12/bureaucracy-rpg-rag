@@ -1,0 +1,162 @@
+[
+  {
+    "action": "Can I claim a speeding fine or parking fine on my expenses?",
+    "gold_snippet": "speeding and parking fines, penalty fares"
+  },
+  {
+    "action": "Will I get reimbursed if I lost the receipt?",
+    "gold_snippet": "no receipt, no reimbursement"
+  },
+  {
+    "action": "What is the mileage rate for using my personal car?",
+    "gold_snippet": "24 pence / mile"
+  },
+  {
+    "action": "What is the maximum hotel rate per night in UK cities outside London?",
+    "gold_snippet": "125 per night"
+  },
+  {
+    "action": "How much can I claim for an evening meal?",
+    "gold_snippet": "evening meal £ 15"
+  },
+  {
+    "action": "Can I book a flight myself and claim it through personal expenses?",
+    "gold_snippet": "Any air flights claimed through personal expenses will not be reimbursed"
+  },
+  {
+    "action": "What is the deadline for submitting an expense claim?",
+    "gold_snippet": "more than four months from the date of the claim"
+  },
+  {
+    "action": "Can I claim expenses for working at home?",
+    "gold_snippet": "No expenses may be claimed for working at home"
+  },
+  {
+    "action": "Does the company reimburse interview expenses?",
+    "gold_snippet": "does not reimburse interview expenses"
+  },
+  {
+    "action": "Can I claim mini bar drinks from my hotel stay?",
+    "gold_snippet": "Mini bar drinks and snacks"
+  },
+  {
+    "action": "Can I ask for an advance on my salary?",
+    "gold_snippet": "will not pay an advance of salary"
+  },
+  {
+    "action": "Who needs to approve an expense claim that is over 1000 pounds?",
+    "gold_snippet": "approval is required from the line manager"
+  },
+  {
+    "action": "Will the company pay for my eye test and glasses?",
+    "gold_snippet": "cost of eye tests and spectacles"
+  },
+  {
+    "action": "What happens if someone falsifies an expense claim?",
+    "gold_snippet": "serious disciplinary offence"
+  },
+  {
+    "action": "Can I claim childcare costs through expenses?",
+    "gold_snippet": "childcare voucher policy through the salary sacrifice scheme"
+  },
+  {
+    "action": "Can I accept a gift from a supplier I do business with?",
+    "gold_snippet": "business dealings on behalf of Sightsavers should not be accepted"
+  },
+  {
+    "action": "Can I reimburse tips given in restaurants and hotels abroad?",
+    "gold_snippet": "reasonable tips given for services provided in restaurants"
+  },
+  {
+    "action": "How much can I claim per day for phone calls home when overseas?",
+    "gold_snippet": "5.00 / day"
+  },
+  {
+    "action": "Can I buy IT hardware or software myself and claim it back?",
+    "gold_snippet": "no IT hardware or software should be obtained"
+  },
+  {
+    "action": "Does the company pay for a passport renewal?",
+    "gold_snippet": "Where a passport renewal or a second passport is required"
+  },
+  {
+    "action": "I need a cab after a late night client meeting, will that be paid for?",
+    "gold_snippet": "Use of taxis is limited to absolutely essential need"
+  },
+  {
+    "action": "Can I expense my coffee and snacks on the train to London?",
+    "gold_snippet": "teas, coffees, beverages or snacks taken in connection with rail travel"
+  },
+  {
+    "action": "I paid the fee to drive into central London, can I get that back?",
+    "gold_snippet": "Congestion Charges will only be reimbursed if it can be demonstrated"
+  },
+  {
+    "action": "Can I buy a birthday card and flowers for a colleague and expense it?",
+    "gold_snippet": "cost of flowers and cards for birthdays"
+  },
+  {
+    "action": "My boss wants to treat the team to drinks after a great project, can this go on expenses?",
+    "gold_snippet": "This cannot be reimbursed via expenses"
+  },
+  {
+    "action": "Can I buy sandwiches for our internal training session and claim them?",
+    "gold_snippet": "will not reimburse the cost of providing sandwiches, snacks, cakes"
+  },
+  {
+    "action": "I stayed with my aunt instead of a hotel, can I buy her a present and claim it?",
+    "gold_snippet": "stay overnight with friends or relatives"
+  },
+  {
+    "action": "Do I have to pay for my own daily commute to the regular office?",
+    "gold_snippet": "expected to meet the full cost of all journeys between your home"
+  },
+  {
+    "action": "Who is allowed to have a company credit card?",
+    "gold_snippet": "regular amount of overseas travel"
+  },
+  {
+    "action": "Can I claim dry cleaning for my suit during a business trip?",
+    "gold_snippet": "not for dry cleaning suits, jackets or top clothing"
+  },
+  {
+    "action": "Are travel vaccinations and malaria tablets covered for work trips?",
+    "gold_snippet": "anti-malarials are required staff will be referred to Interhealth"
+  },
+  {
+    "action": "Will the company pay my membership fee for a professional body?",
+    "gold_snippet": "Only professional subscriptions and fees of specific organisations approved by HMRC"
+  },
+  {
+    "action": "Should I take a video call instead of flying to a meeting?",
+    "gold_snippet": "using tele-conferencing and video conferencing"
+  },
+  {
+    "action": "How long must I keep the paper receipts for an EU funded project?",
+    "gold_snippet": "the original documentation must be kept in order"
+  },
+  {
+    "action": "Can I submit a very small claim of just a few pounds?",
+    "gold_snippet": "total should not be submitted unless three months has elapsed"
+  },
+  {
+    "action": "I have leftover foreign cash after visiting a country office, what should I do with it?",
+    "gold_snippet": "Do not bring any unused currency back to the UK"
+  },
+  {
+    "action": "On which day of the week do I get paid back after my claim is approved?",
+    "gold_snippet": "BACS run will normally take place each Wednesday"
+  },
+  {
+    "action": "I read my work emails on my own phone, can I claim the data costs?",
+    "gold_snippet": "download work email in the UK then you do so at your own expense"
+  },
+  {
+    "action": "I bought a new laptop myself for work, will I get the money back?",
+    "gold_snippet": "should only be purchased via centrally approved Sightsavers channels"
+  },
+  {
+    "action": "What details must I record when I take a donor out for lunch?",
+    "gold_snippet": "the names of the persons entertained and their organisation"
+  }
+]

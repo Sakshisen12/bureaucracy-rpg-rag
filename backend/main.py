@@ -307,7 +307,7 @@ async def evaluate_action(req: ActionRequest, request: Request):
             detail="GROQ_API_KEY missing — add it in Render Environment settings."
         )
 
-    docs = retriever.retrieve(req.action)
+    docs = retriever.retrieve(req.action, mode=os.getenv("RETRIEVAL_MODE", "dense"))
     context = "\n\n".join([doc.page_content for doc in docs])
 
     # Build conversation history for context (last 5 turns max to stay within token limits)

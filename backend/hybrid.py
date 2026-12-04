@@ -9,8 +9,10 @@ def _embed(texts):
     return np.array(list(_embedder.embed(texts)), dtype="float32")
 
 class HybridRetriever:
-    def __init__(self, docs, k=3, pool=10, rrf_k=60):
+    # CHANGE 1: two new arguments, w_bm25 and w_dense
+    def __init__(self, docs, k=3, pool=10, rrf_k=60, w_bm25=1.0, w_dense=1.0):
         self.docs, self.k, self.pool, self.rrf_k = docs, k, pool, rrf_k
+        self.w_bm25, self.w_dense = w_bm25, w_dense   # CHANGE 1: store them
         self.bm25 = BM25Retriever.from_documents(docs, k=pool)
         vecs = _embed([d.page_content for d in docs])
         faiss.normalize_L2(vecs)
@@ -29,10 +31,12 @@ class HybridRetriever:
         if mode == "bm25":  return self._bm25(query)[: self.k]
         if mode == "dense": return self._dense(query)[: self.k]
         scores, by_id = {}, {}
-        for ranking in (self._bm25(query), self._dense(query)):
+        # CHANGE 2: each ranking now comes with its own weight
+        for ranking, w in ((self._bm25(query), self.w_bm25),
+                           (self._dense(query), self.w_dense)):
             for rank, d in enumerate(ranking):
                 key = d.page_content
                 by_id[key] = d
-                scores[key] = scores.get(key, 0) + 1 / (self.rrf_k + rank + 1)  # RRF
+                scores[key] = scores.get(key, 0) + w / (self.rrf_k + rank + 1)  # weighted RRF
         top = sorted(scores, key=scores.get, reverse=True)[: self.k]
         return [by_id[k] for k in top]
